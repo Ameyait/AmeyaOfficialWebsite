@@ -11,7 +11,10 @@ export default function AiHeroSection() {
     <>
       <Head>
         <title>Ameya IT Solutions – AI Hero Section</title>
-        <meta name="description" content="Smart AI solutions, SAP, automation and digital transformation." />
+        <meta
+          name="description"
+          content="Smart AI solutions, SAP, automation and digital transformation."
+        />
       </Head>
 
       <section>
@@ -28,7 +31,10 @@ export default function AiHeroSection() {
                 </h1>
 
                 <Text variant="p">
-                 We transform bold ideas into smart, tech-driven solutions using AI and modern applications. From automation to immersive digital experiences, we fuse creativity with technology to empower growth and accelerate success.
+                  We transform bold ideas into smart, tech-driven solutions
+                  using AI and modern applications. From automation to immersive
+                  digital experiences, we fuse creativity with technology to
+                  empower growth and accelerate success.
                 </Text>
 
                 <Link href="/about">
@@ -47,7 +53,6 @@ export default function AiHeroSection() {
                   priority={true}
                 />
               </div>
-
             </div>
           </div>
         </div>

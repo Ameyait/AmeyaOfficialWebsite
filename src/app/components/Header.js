@@ -35,7 +35,13 @@ export default function Header() {
                 {/* Logo */}
                 <div className="nav_logo flex items-center">
                     <Link href="/">
-                        <MyImage src="/images/ameya_logo.png" alt="Ameya Logo" width={100} height={100} />
+                        <MyImage 
+  src="/images/ameya_logo.png" 
+  alt="Ameya IT Solutions - Web Development & Software Company"
+  title="Ameya IT Solutions"
+  width={100} 
+  height={100} 
+/>
                     </Link>
                 </div>
 

@@ -253,6 +253,7 @@ const AboutPage = () => {
           </div>
         </section>
       </section>
+      
     </>
   )
 }

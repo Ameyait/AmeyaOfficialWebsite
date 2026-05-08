@@ -17,7 +17,7 @@ const Footer = () => {
                             <Link href="/">
                                 <MyImage
                                     src="/images/foo-img.png"
-                                    alt="Ameya Logo"
+                                    alt="Ameya"
                                     width="160"
                                     height="120"
                                     className="mb-1"
