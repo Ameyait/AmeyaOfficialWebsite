@@ -3,6 +3,7 @@
 /* ===================== Imports ===================== */
 import Link from "next/link";
 import Text from "../components/common/Text";
+import PortfolioProjectsSection from "../components/home/PortfolioProjectsSection";
 
 import {
   FaLaptopCode,
@@ -75,15 +76,15 @@ const PROJECTS = [
     desc: "Simple Staff Management System to manage employee profiles, payslips, holiday calendar, and leave tracking."
   },
   {
-  icon: FaUniversity,
-  title: "News App",
-  desc: "Real-time news platform delivering personalized content, trending stories, and category-based updates with a seamless user experience.",
-},
+    icon: FaUniversity,
+    title: "News App",
+    desc: "Real-time news platform delivering personalized content, trending stories, and category-based updates with a seamless user experience.",
+  },
   {
-  icon: FaRocket,
-  title: "Appointment Management System",
-  desc: "Smart scheduling platform that allows users to book time slots, manage appointments, and streamline service-based operations efficiently.",
-},
+    icon: FaRocket,
+    title: "Appointment Management System",
+    desc: "Smart scheduling platform that allows users to book time slots, manage appointments, and streamline service-based operations efficiently.",
+  },
   {
     icon: FaMicrophone,
     title: "Audio Streaming App",
@@ -168,6 +169,9 @@ export default function PortfolioPage() {
           </div>
         </div>
       </section>
+      
+      <PortfolioProjectsSection />
+
 
       {/* CTA */}
       <section className="max-w-6xl mx-auto px-6 md:px-24 py-20">
