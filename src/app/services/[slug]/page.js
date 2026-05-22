@@ -11,6 +11,8 @@ export function generateStaticParams() {
     { slug: 'data-science' }
   ];
 }
+  import { notFound } from "next/navigation";
+  export const dynamicParams = false;
 export default function ServicePage({ params }) {
   const { slug } = params;
 
@@ -83,11 +85,13 @@ export default function ServicePage({ params }) {
   },
 };
 
-  const content = serviceContent[slug] || {
-    title: 'Service Not Found',
-    description: 'This service does not exist.',
-    features: [],
-  };
+
+
+const content = serviceContent[slug];
+
+if (!content) {
+  notFound();
+}
 
   return (
     <>

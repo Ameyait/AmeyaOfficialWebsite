@@ -41,9 +41,8 @@ const Footer = () => {
                             <h3 className="font-semibold text-lg mb-4">Services</h3>
                             <ul className="space-y-2 ">
                                 <li><Link href="/services/web-technologies" className="hover:underline">Web Development</Link></li>
-                                <li><Link href="/services/app-development" className="hover:underline">App Development</Link></li>
-                                <li><Link href="/services/sap-services" className="hover:underline">SAP Services</Link></li>
-                                <li><Link href="/services/ai-ml" className="hover:underline">AI-ML</Link></li>
+                                <li><Link href="/services/application-development" className="hover:underline">App Development</Link></li>
+                                <li><Link href="/services/artificial-intelligence" className="hover:underline">AI-ML</Link></li>
                                 <li><Link href="/services/sap-services" className="hover:underline">SAP Services</Link></li>
                                 <li><Link href="/services/cloud-services" role="menuitem" className="hover:underline">Cloud Services</Link></li>
                             </ul>
@@ -78,33 +77,17 @@ const Footer = () => {
                             {/* Social Icons */}
                             <div className="flex gap-4 mt-5">
                                 <a
-                                    href="https://www.linkedin.com"
+                                    href="https://www.linkedin.com/company/ameya-it-solutions/"
                                     target="_blank"
                                     className="w-9 h-9 flex items-center justify-center rounded-full bg-white/20 hover:bg-white hover:text-gray-700 transition"
                                 >
                                     <FaLinkedin size={18} />
                                 </a>
-
-                                <a
-                                    href="https://x.com"
-                                    target="_blank"
-                                    className="w-9 h-9 flex items-center justify-center rounded-full bg-white/20 hover:bg-white hover:text-gray-700 transition"
-                                >
-                                    <FaXTwitter size={18} />
-                                </a>
-
-                                <a
-                                    href="https://instagram.com"
-                                    target="_blank"
-                                    className="w-9 h-9 flex items-center justify-center rounded-full bg-white/20 hover:bg-white hover:text-gray-700 transition"
-                                >
-                                    <FaInstagram size={18} />
-                                </a>
                             </div>
                         </div>
                     </div>
                     <div className="border-t border-primary-bg mt-10 pt-6 text-center  text-sm">
-                        © {new Date().getFullYear()} Ameya Software. All Rights Reserved.
+                        © {new Date().getFullYear()} AmeyaIt Solutions. All Rights Reserved.
                     </div>
                 </div>
             </footer>

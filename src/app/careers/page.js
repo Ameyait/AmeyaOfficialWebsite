@@ -120,22 +120,6 @@ export default function CareersPage() {
                             If you love craftsmanship, ownership, and learning fast — you’ll fit
                             right in.
                         </p>
-
-                        <div className="mt-8 flex flex-wrap gap-4">
-                            <div>
-                                <Link href="/contact">
-                                    <RoundButton
-                                        text="View Open Roles"
-                                    />
-                                </Link>
-                            </div>
-                            <a
-                                href="#culture"
-                                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-gray-200 text-gray-700 hover:shadow-sm transition"
-                            >
-                                Our Culture
-                            </a>
-                        </div>
                     </div>
 
                     <div className="lg:w-1/2 shadow-md bg-white rounded-lg">
@@ -175,50 +159,6 @@ export default function CareersPage() {
                     </div>
                 </div>
             </section>
-            <section id="open-roles" className="py-16 secondary-bg">
-                <div className="max-w-7xl mx-auto px-6 lg:px-12">
-                    <div className="flex items-center justify-between mb-8">
-                        <h2 className="text-3xl font-bold">Open Positions</h2>
-                        <p className="text-gray-600">Updated: Aug 9, 2025</p>
-                    </div>
-
-                    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                        {JOBS.map((job) => (
-                            <article
-                                key={job.id}
-                                className="relative group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg transition"
-                            >
-                                <div className="flex items-start gap-4">
-                                    <div className="flex-1">
-                                        <h3 className="text-lg font-semibold text-gray-900">
-                                            {job.title}
-                                        </h3>
-                                        <div className="text-sm text-gray-500 mt-1">
-                                            {job.location} • {job.level}
-                                        </div>
-
-                                        <ul className="mt-3 space-y-2 text-sm text-gray-600">
-                                            {job.bullets.map((b, idx) => (
-                                                <li key={idx} className="flex items-start gap-2">
-                                                    <span className="mt-1">•</span>
-                                                    <span>{b}</span>
-                                                </li>
-                                            ))}
-                                        </ul>
-
-                                        <div className="mt-5 flex items-center gap-3">
-                                            <RoundButton
-                                                onClick={() => openApply(job)}
-                                                text="Apply"
-                                            />
-                                        </div>
-                                    </div>
-                                </div>
-                            </article>
-                        ))}
-                    </div>
-                </div>
-            </section>
             <section className="py-16">
                 <div className="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center justify-between bg-gradient-to-r from-[#fff1f5] to-[#fff7f9] p-8 rounded-2xl">
                     <div>
@@ -236,12 +176,6 @@ export default function CareersPage() {
                     </div>
                 </div>
             </section>
-
-            {/* Footer-like small */}
-            <footer className="py-10 text-center text-sm text-gray-500">
-                © {new Date().getFullYear()} Ameyait • Built with ❤️
-            </footer>
-
             {/* APPLY DRAWER / MODAL */}
             {applyJob && (
                 <div

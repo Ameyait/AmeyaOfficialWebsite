@@ -77,7 +77,7 @@ export default function ContactSection() {
                   type="submit"
                   className="w-full bg-primary-text rounded-sm  text-white py-3  font-semibold shadow-md cursor-pointer transition-transform transform hover:scale-105"
                 >
-                  Send Message 🚀
+                  Send Message
                 </button>
               </form>
             </div>
