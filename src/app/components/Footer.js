@@ -6,7 +6,6 @@ import Text from "./common/Text";
 import MyImage from "./MyImage";
 import { FaLinkedin, FaInstagram, FaMapMarkerAlt, FaPhoneAlt } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
-import { FaXTwitter } from "react-icons/fa6";
 const Footer = () => {
     return (
         <>
@@ -47,8 +46,6 @@ const Footer = () => {
                                 <li><Link href="/services/cloud-services" role="menuitem" className="hover:underline">Cloud Services</Link></li>
                             </ul>
                         </div>
-
-                        {/* Contact */}
                         <div>
                             <h3 className="font-semibold text-lg mb-4">Contact Us</h3>
                             {/* Address */}
@@ -69,12 +66,10 @@ const Footer = () => {
                                 <FaPhoneAlt size={18} />
                                 +91 7993174833
                             </div>
-                            {/* Email */}
                             <div className="flex items-center gap-2 text-sm mt-2">
                                 <MdEmail size={18} />
                                 info@ameyait.com
                             </div>
-                            {/* Social Icons */}
                             <div className="flex gap-4 mt-5">
                                 <a
                                     href="https://www.linkedin.com/company/ameya-it-solutions/"
